@@ -3,7 +3,7 @@
 ### Windows
 
 * Visual Studio Professional 2010 (2008 should work, 2012 is unsupported at the moment)
-* DirectX SDK (http://www.microsoft.com/en-us/download/details.aspx?id=6812)
+* DirectX SDK (https://www.microsoft.com/en-us/download/details.aspx?id=6812)
 * CMake 2.8.10+ (during installation, click Yes to add to path)
 * gitbash (same, add to path manually if necessary)
 * Subversion (same, add to path manually if necessary)
