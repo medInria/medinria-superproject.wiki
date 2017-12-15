@@ -41,7 +41,7 @@ You'll need to install the appropriate packages that provide the following softw
 
 On Deb based distributions (Debian, Ubuntu, Mint...) :
 
-`aptitude install gcc g++ git subversion cmake qt4-dev-tools libxt-dev libzip-dev boost-dev`
+`aptitude install gcc g++ git subversion cmake qt4-dev-tools libxt-dev libzip-dev libboost-dev`
 
 On RPM based distributions (Fedora, Red-Hat, OpenSUSE...) :
 
